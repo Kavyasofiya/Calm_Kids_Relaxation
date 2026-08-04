@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌸 CalmKids · 10 Relaxing Games</title>
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- ===== FAVICON (Built-in SVG) ===== -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+</head>
+<body class="theme-day">
+
+  <!-- ===== FLOATING ELEMENTS ===== -->
+  <div class="floating-elements" id="floatingElements">
+    <div class="float-item">☁️</div>
+    <div class="float-item">✨</div>
+    <div class="float-item">🌸</div>
+    <div class="float-item">⭐</div>
+    <div class="float-item">🌿</div>
+    <div class="float-item">🦋</div>
+    <div class="float-item">🌈</div>
+    <div class="float-item">💫</div>
+  </div>
+
+  <!-- ===== CELEBRATION CONTAINER ===== -->
+  <div class="celebration" id="celebrationContainer"></div>
+
+  <!-- ===== MAIN CARD ===== -->
+  <div class="main-card" role="main">
+    
+    <!-- ===== HEADER WITH LOGO ===== -->
+    <div class="header-logo">
+      <svg width="60" height="60" viewBox="0 0 100 100" style="display:inline-block;">
+        <circle cx="50" cy="50" r="45" fill="#b8e1fc" opacity="0.3"/>
+        <circle cx="50" cy="50" r="35" fill="#d4f0ff" opacity="0.5"/>
+        <text x="50" y="55" text-anchor="middle" font-size="45">🌸</text>
+      </svg>
+      <h1>
+        <span id="themeIcon">🌿</span> CalmKids <span>🧘</span>
+      </h1>
+    </div>
+    <!-- Decorative Banner -->
+<div style="
+  background: linear-gradient(135deg, #b8e1fc, #d4f0ff);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  margin: 10px 0;
+  font-size: 2rem;
+">
+  🌈 Welcome to CalmKids! 🌈
+</div>
+<div style="display: flex; gap: 20px; justify-content: center; margin: 10px 0;">
+  <div class="character-avatar">🦉</div>
+  <div class="character-avatar">🐻</div>
+  <div class="character-avatar">🐱</div>
+  <div class="character-avatar">🦋</div>
+  <div class="character-avatar">🐠</div>
+</div>
+    <!-- ===== NAVIGATION TABS (10 Games) ===== -->
+    <div class="nav-tabs" id="navTabs">
+      <button class="tab-btn active" data-tab="breath">
+        <span class="tab-icon">🌬️</span> Breathe
+      </button>
+      <button class="tab-btn" data-tab="color">
+        <span class="tab-icon">🎨</span> Color
+      </button>
+      <button class="tab-btn" data-tab="match">
+        <span class="tab-icon">🧩</span> Match
+      </button>
+      <button class="tab-btn" data-tab="waves">
+        <span class="tab-icon">🌊</span> Waves
+      </button>
+      <button class="tab-btn" data-tab="bubbles">
+        <span class="tab-icon">🫧</span> Bubbles
+      </button>
+      <button class="tab-btn" data-tab="stars">
+        <span class="tab-icon">⭐</span> Stars
+      </button>
+      <button class="tab-btn" data-tab="mandala">
+        <span class="tab-icon">🌀</span> Mandala
+      </button>
+      <button class="tab-btn" data-tab="aquarium">
+        <span class="tab-icon">🐠</span> Aquarium
+      </button>
+      <button class="tab-btn" data-tab="garden">
+        <span class="tab-icon">🌻</span> Garden
+      </button>
+      <button class="tab-btn" data-tab="zen">
+        <span class="tab-icon">🪷</span> Zen
+      </button>
+    </div>
+<!-- Image Cards -->
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 10px 0;">
+  <div style="background: linear-gradient(135deg, #FF6B6B, #FF8E8E); border-radius: 12px; padding: 15px; text-align: center;">
+    <div style="font-size: 2.5rem;">🧘</div>
+    <div style="font-size: 0.7rem; color: white;">Calm</div>
+  </div>
+  <div style="background: linear-gradient(135deg, #4D96FF, #6BB3FF); border-radius: 12px; padding: 15px; text-align: center;">
+    <div style="font-size: 2.5rem;">🌊</div>
+    <div style="font-size: 0.7rem; color: white;">Peace</div>
+  </div>
+  <div style="background: linear-gradient(135deg, #6BCB77, #8DDB99); border-radius: 12px; padding: 15px; text-align: center;">
+    <div style="font-size: 2.5rem;">🌿</div>
+    <div style="font-size: 0.7rem; color: white;">Nature</div>
+  </div>
+  <div style="background: linear-gradient(135deg, #FFD93D, #FFE566); border-radius: 12px; padding: 15px; text-align: center;">
+    <div style="font-size: 2.5rem;">⭐</div>
+    <div style="font-size: 0.7rem; color: #333;">Shine</div>
+  </div>
+</div>
+    <!-- ===== TAB CONTENT ===== -->
+    <div class="tab-content">
+
+      <!-- 1. BREATHING TAB -->
+      <div id="breathTab" class="tab-panel active">
+        <div class="breathe-area">
+          <div class="circle-wrapper">
+            <div class="circle-bg">
+              <div id="breathCircle" class="inner-circle" role="button" tabindex="0">🌬️</div>
+            </div>
+          </div>
+          <div id="breathStatus" class="breath-text">🌱 ready</div>
+          <div class="breath-hint">👆 tap the circle or press Start</div>
+        </div>
+        <div class="control-bar">
+          <button id="startBtn" class="btn btn-primary">▶ Start</button>
+          <button id="resetBtn" class="btn">⟳ Reset</button>
+          <div class="mood-selector">
+            <span class="mood-label">🎨 theme</span>
+            <button class="mood-btn active-mood" data-theme="day">☀️</button>
+            <button class="mood-btn" data-theme="night">🌙</button>
+            <button class="mood-btn" data-theme="garden">🌺</button>
+          </div>
+          <label class="sound-toggle" id="soundToggle">
+            <span id="soundIcon">🔊</span>
+            <span id="soundLabel">Sound</span>
+          </label>
+        </div>
+        <div id="affirmationBox" class="affirmation-box">
+          <span class="affirmation-emoji">🌸</span>
+          <span id="affirmationText">You are safe, you are kind.</span>
+        </div>
+        <div class="breath-counter">🌟 Breaths: <span id="breathCount">0</span></div>
+      </div>
+
+      <!-- 2. COLOR CALM -->
+      <div id="colorTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🎨 Color Calm</h2>
+          <p class="game-desc">Tap to fill colors and create peaceful patterns</p>
+          <div class="color-grid" id="colorGrid"></div>
+          <div class="color-palette" id="colorPalette">
+            <button class="color-btn active" data-color="#FF6B6B" style="background:#FF6B6B"></button>
+            <button class="color-btn" data-color="#FFD93D" style="background:#FFD93D"></button>
+            <button class="color-btn" data-color="#6BCB77" style="background:#6BCB77"></button>
+            <button class="color-btn" data-color="#4D96FF" style="background:#4D96FF"></button>
+            <button class="color-btn" data-color="#FF6BD6" style="background:#FF6BD6"></button>
+            <button class="color-btn" data-color="#A66BFF" style="background:#A66BFF"></button>
+          </div>
+          <button class="btn btn-primary" id="resetColorsBtn">⟳ Reset</button>
+        </div>
+      </div>
+
+      <!-- 3. SHAPE MATCH -->
+      <div id="matchTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🧩 Shape Match</h2>
+          <p class="game-desc">Find matching pairs to build focus</p>
+          <div class="match-grid" id="matchGrid"></div>
+          <div class="match-score">🎯 Matches: <span id="matchCount">0</span> / 6</div>
+          <button class="btn btn-primary" id="resetMatchBtn">⟳ New Game</button>
+        </div>
+      </div>
+
+      <!-- 4. OCEAN WAVES -->
+      <div id="wavesTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🌊 Ocean Waves</h2>
+          <p class="game-desc">Drag to create calming ripples</p>
+          <canvas id="waveCanvas" class="wave-canvas"></canvas>
+          <div class="wave-controls">
+            <button class="btn" id="clearWavesBtn">🌊 Clear</button>
+            <button class="btn btn-primary" id="autoWaveBtn">🎵 Auto Wave</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. BUBBLE POP -->
+      <div id="bubblesTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🫧 Bubble Pop</h2>
+          <p class="game-desc">Pop bubbles gently and watch them float away</p>
+          <canvas id="bubbleCanvas" class="bubble-canvas"></canvas>
+          <div class="bubble-controls">
+            <button class="btn btn-primary" id="addBubbleBtn">➕ Add Bubble</button>
+            <button class="btn" id="clearBubblesBtn">🗑️ Clear</button>
+            <span class="bubble-count">🫧 <span id="bubbleCount">0</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. STAR CATCHER -->
+      <div id="starsTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">⭐ Star Catcher</h2>
+          <p class="game-desc">Catch falling stars to collect peaceful energy</p>
+          <canvas id="starCanvas" class="star-canvas"></canvas>
+          <div class="star-score">⭐ Stars: <span id="starCount">0</span></div>
+          <button class="btn btn-primary" id="resetStarsBtn">⟳ New Game</button>
+        </div>
+      </div>
+
+      <!-- 7. MANDALA -->
+      <div id="mandalaTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🌀 Mandala Art</h2>
+          <p class="game-desc">Create symmetrical patterns by clicking</p>
+          <canvas id="mandalaCanvas" class="mandala-canvas"></canvas>
+          <div class="mandala-controls">
+            <button class="btn" id="clearMandalaBtn">🗑️ Clear</button>
+            <button class="btn btn-primary" id="randomMandalaBtn">🎨 Random</button>
+            <input type="color" id="mandalaColor" value="#FF6B6B" class="mandala-color">
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. AQUARIUM -->
+      <div id="aquariumTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🐠 Calm Aquarium</h2>
+          <p class="game-desc">Watch peaceful fish swim and tap to add food</p>
+          <canvas id="aquariumCanvas" class="aquarium-canvas"></canvas>
+          <div class="aquarium-controls">
+            <button class="btn btn-primary" id="addFishBtn">🐟 Add Fish</button>
+            <button class="btn" id="clearFishBtn">🗑️ Clear</button>
+            <span class="fish-count">🐠 <span id="fishCount">0</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. GARDEN -->
+      <div id="gardenTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🌻 Peaceful Garden</h2>
+          <p class="game-desc">Plant flowers by clicking to grow a beautiful garden</p>
+          <canvas id="gardenCanvas" class="garden-canvas"></canvas>
+          <div class="garden-controls">
+            <button class="btn btn-primary" id="plantFlowerBtn">🌷 Plant</button>
+            <button class="btn" id="clearGardenBtn">🗑️ Clear</button>
+            <span class="flower-count">🌺 <span id="flowerCount">0</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10. ZEN ZONE -->
+      <div id="zenTab" class="tab-panel">
+        <div class="game-container">
+          <h2 class="game-title">🪷 Zen Zone</h2>
+          <p class="game-desc">Draw calming patterns with your finger</p>
+          <canvas id="zenCanvas" class="zen-canvas"></canvas>
+          <div class="zen-controls">
+            <button class="btn" id="clearZenBtn">🗑️ Clear</button>
+            <button class="btn btn-primary" id="rainbowZenBtn">🌈 Rainbow</button>
+            <input type="color" id="zenColor" value="#4D96FF" class="zen-color">
+            <span class="zen-size">
+              <label>Size: <input type="range" id="zenSize" min="2" max="20" value="8"></label>
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== FOOTER WITH DECORATIVE SVG ===== -->
+    <div class="footer-credit">
+      <svg width="16" height="16" viewBox="0 0 24 24" style="display:inline-block;vertical-align:middle;">
+        <text x="0" y="20" font-size="20">💙</text>
+      </svg>
+      10 calm activities · for little minds
+      <svg width="16" height="16" viewBox="0 0 24 24" style="display:inline-block;vertical-align:middle;">
+        <text x="0" y="20" font-size="20">🧘</text>
+      </svg>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
